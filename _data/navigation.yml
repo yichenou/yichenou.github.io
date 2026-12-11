@@ -11,14 +11,14 @@ main:
   - title: "Work in Progress"
     url: /workinprogress/
 
-  - title: "Science Fair Projects"
-    url: /404/    
+  #- title: "Science Fair Projects"
+  #  url: /404/    
 
-  - title: "Hisory Fair Projects"
-    url: /historyfair/    
+  #- title: "Hisory Fair Projects"
+  #  url: /historyfair/    
     
-  - title: "Piano and Music"
-    url: /404/
+  #- title: "Piano and Music"
+  #  url: /404/
         
   #- title: "Blog Posts"
   #  url: /year-archive/
